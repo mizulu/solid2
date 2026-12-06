@@ -1,6 +1,12 @@
 {
   "builds": [
     {
+      "sha": "c6b68980dfd19825eb7e5a072a4fd91ce436ace1",
+      "commitDate": "2026-12-06T10:05:02Z",
+      "completedAt": "2026-12-06T12:51:57Z",
+      "preview": false
+    },
+    {
       "sha": "56bca547a997a97ecc5b1bbd11cc6e43d9796224",
       "commitDate": "2026-12-05T12:39:40Z",
       "completedAt": "2026-12-05T17:11:14Z",
